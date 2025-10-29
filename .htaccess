@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Adjust RewriteBase if your site is not at /catalog/
+    RewriteBase /catalog/
+
+    # Don't rewrite requests that are already for the /public directory
+    RewriteCond %{REQUEST_URI} !^/catalog/public/
+
+    # Send everything else to the public folder
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

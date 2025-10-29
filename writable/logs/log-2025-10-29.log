@@ -1,0 +1,1043 @@
+ERROR - 2025-10-29 03:03:58 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#9 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-10-29 03:03:58 --> CodeIgniter\Database\Exceptions\DatabaseException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 03:03:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+in SYSTEMPATH\Database\Postgre\Connection.php on line 211.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 03:03:58 --> [Caused by] ErrorException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+in SYSTEMPATH\Database\Postgre\Connection.php on line 206.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^', 'C:\\xampp\\htdocs\\catalog\\system\\Database\\Postgre\\Connection.php', 206)
+ 2 SYSTEMPATH\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 4 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 5 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 6 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 7 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 8 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-29 03:07:02 --> Error connecting to the database: ErrorException: pg_connect(): Unable to connect to PostgreSQL server: FATAL:  database &quot;db_catalog&quot; does not exist in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:78
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_connect(): U...', 'C:\\xampp\\htdocs...', 78)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(78): pg_connect('host=localhost ...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(421): CodeIgniter\Database\Postgre\Connection->connect(false)
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#9 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-10-29 03:07:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [Postgre]: pg_connect(): Unable to connect to PostgreSQL server: FATAL:  database &quot;db_catalog&quot; does not exist
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-29 03:14:34 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#9 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-10-29 03:14:34 --> CodeIgniter\Database\Exceptions\DatabaseException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 03:14:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+in SYSTEMPATH\Database\Postgre\Connection.php on line 211.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 03:14:34 --> [Caused by] ErrorException: pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^
+in SYSTEMPATH\Database\Postgre\Connection.php on line 206.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Query failed: ERROR:  relation &quot;products&quot; does not exist
+LINE 2: FROM &quot;products&quot;
+             ^', 'C:\\xampp\\htdocs\\catalog\\system\\Database\\Postgre\\Connection.php', 206)
+ 2 SYSTEMPATH\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 4 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC')
+ 5 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM "products"
+ORDER BY "created_at" DESC', [], false)
+ 6 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 7 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 8 APPPATH\Controllers\Catalog.php(11): CodeIgniter\BaseModel->findAll()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 04:04:42 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: catalog]
+in APPPATH\Models\ProductModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\catalog\\app\\Models\\ProductModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ProductModel')
+ 3 APPPATH\Controllers\Catalog.php(10): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ProductModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 04:04:51 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: catalog]
+in APPPATH\Models\ProductModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\catalog\\app\\Models\\ProductModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ProductModel')
+ 3 APPPATH\Controllers\Catalog.php(10): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ProductModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 04:10:45 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: catalog]
+in APPPATH\Models\ProductModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\catalog\\app\\Models\\ProductModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ProductModel')
+ 3 APPPATH\Controllers\Catalog.php(10): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ProductModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 04:10:49 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: catalog]
+in APPPATH\Models\ProductModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\catalog\\app\\Models\\ProductModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ProductModel')
+ 3 APPPATH\Controllers\Catalog.php(10): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ProductModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 04:11:19 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: catalog]
+in APPPATH\Models\ProductModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\catalog\\app\\Models\\ProductModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ProductModel')
+ 3 APPPATH\Controllers\Catalog.php(10): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ProductModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Catalog->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-29 04:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:33:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:45:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:47:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:52:40 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\home\landing.php(22): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 04:52:40 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\home\landing.php(24): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#14 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#15 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#16 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#17 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#18 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#19 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#20 {main}
+ERROR - 2025-10-29 04:52:44 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(119): site_settings()
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->settings()
+#11 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#12 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+ERROR - 2025-10-29 04:52:44 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\settings\form.php(18): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/settings/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(121): view('admin/settings/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->settings()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:53:09 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:53:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:58:12 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\home\landing.php(22): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 04:58:12 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\home\landing.php(24): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#14 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#15 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#16 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#17 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#18 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#19 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#20 {main}
+ERROR - 2025-10-29 04:58:37 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:58:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:58:45 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\form.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(61): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->productEdit('1')
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:58:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:58:57 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:59:02 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\home\landing.php(22): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 04:59:02 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\home\landing.php(24): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('home/landing', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Controllers\Home.php(11): view('home/landing')
+#14 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#15 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#16 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#17 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#18 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#19 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#20 {main}
+ERROR - 2025-10-29 04:59:04 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(14): site_settings()
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#11 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#12 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+ERROR - 2025-10-29 04:59:04 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\catalog\index.php(25): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('catalog/index', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(24): view('catalog/index', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 04:59:18 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\form.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(61): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->productEdit('1')
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:59:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 04:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:59:48 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 04:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 04:59:52 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(14): site_settings()
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#11 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#12 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+ERROR - 2025-10-29 04:59:52 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\catalog\index.php(25): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('catalog/index', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(24): view('catalog/index', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 05:05:14 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 05:05:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 05:05:19 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(14): site_settings()
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#11 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#12 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+ERROR - 2025-10-29 05:05:19 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\catalog\index.php(25): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('catalog/index', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(24): view('catalog/index', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+ERROR - 2025-10-29 05:06:45 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\form.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(61): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->productEdit('2')
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 05:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:06:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 05:06:55 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\admin\products\index.php(15): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('admin/products/...', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Admin.php(13): view('admin/products/...', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Admin->products()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 05:06:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-10-29 05:06:59 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(14): site_settings()
+#10 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#11 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#12 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+ERROR - 2025-10-29 05:06:59 --> ErrorException: pg_query(): Query failed: ERROR:  relation &quot;settings&quot; does not exist
+LINE 2: FROM &quot;settings&quot;
+             ^ in C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php:206
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'pg_query(): Que...', 'C:\\xampp\\htdocs...', 206)
+#1 C:\xampp\htdocs\catalog\system\Database\Postgre\Connection.php(206): pg_query(Object(PgSql\Connection), 'SELECT *\nFROM "...')
+#2 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(738): CodeIgniter\Database\Postgre\Connection->execute('SELECT *\nFROM "...')
+#3 C:\xampp\htdocs\catalog\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM "...')
+#4 C:\xampp\htdocs\catalog\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#5 C:\xampp\htdocs\catalog\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\catalog\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\catalog\app\Models\SettingsModel.php(16): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\catalog\app\Helpers\site_helper.php(18): App\Models\SettingsModel->getAllSettings()
+#9 C:\xampp\htdocs\catalog\app\Views\partials\navbar.php(6): site_settings()
+#10 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#11 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('partials/navbar', Array, true)
+#13 C:\xampp\htdocs\catalog\app\Views\catalog\index.php(25): view('partials/navbar')
+#14 C:\xampp\htdocs\catalog\system\View\View.php(224): include('C:\\xampp\\htdocs...')
+#15 C:\xampp\htdocs\catalog\system\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#16 C:\xampp\htdocs\catalog\system\Common.php(1173): CodeIgniter\View\View->render('catalog/index', Array, true)
+#17 C:\xampp\htdocs\catalog\app\Controllers\Catalog.php(24): view('catalog/index', Array)
+#18 C:\xampp\htdocs\catalog\system\CodeIgniter.php(933): App\Controllers\Catalog->index()
+#19 C:\xampp\htdocs\catalog\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Catalog))
+#20 C:\xampp\htdocs\catalog\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#21 C:\xampp\htdocs\catalog\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#22 C:\xampp\htdocs\catalog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#23 C:\xampp\htdocs\catalog\public\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#24 {main}
+DEBUG - 2025-10-29 05:18:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:19:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-29 05:23:26 --> ErrorException: Undefined array key "banner"
+[Method: GET, Route: /]
+in APPPATH\Views\home\landing.php on line 25.
+ 1 APPPATH\Views\home\landing.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "banner"', 'C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('home/landing', [], true)
+ 5 APPPATH\Controllers\Home.php(11): view('home/landing')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 05:23:41 --> ErrorException: Undefined array key "banner"
+[Method: GET, Route: /]
+in APPPATH\Views\home\landing.php on line 25.
+ 1 APPPATH\Views\home\landing.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "banner"', 'C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('home/landing', [], true)
+ 5 APPPATH\Controllers\Home.php(11): view('home/landing')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 05:23:51 --> ErrorException: Undefined array key "banner"
+[Method: GET, Route: /]
+in APPPATH\Views\home\landing.php on line 25.
+ 1 APPPATH\Views\home\landing.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "banner"', 'C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('home/landing', [], true)
+ 5 APPPATH\Controllers\Home.php(11): view('home/landing')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-29 05:23:58 --> ErrorException: Undefined array key "banner"
+[Method: GET, Route: /]
+in APPPATH\Views\home\landing.php on line 25.
+ 1 APPPATH\Views\home\landing.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "banner"', 'C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\catalog\\app\\Views\\home\\landing.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('home/landing', [], true)
+ 5 APPPATH\Controllers\Home.php(11): view('home/landing')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(30): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-29 05:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:51:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:51:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:51:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:52:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:52:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:54:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 05:54:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:21:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:21:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:21:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:23:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:23:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 06:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
